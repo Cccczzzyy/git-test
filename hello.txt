@@ -1,6 +1,6 @@
-hello wold
-哈吉米南北绿豆
-哈吉米南北绿豆
+hello world
+哈吉米呀南北绿豆
+哈吉米呀南北绿豆
 哈吉米哈吉米
 master
 fix-bug
